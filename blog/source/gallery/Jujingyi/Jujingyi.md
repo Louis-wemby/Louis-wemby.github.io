@@ -6,6 +6,7 @@ top_img: /figure/gallery/Jujingyi/Jujingyi-banner.png
 aside: false
 ---
 
+![](/figure/gallery/Jujingyi/image.png)
 ![](/figure/gallery/Jujingyi/image0.png)
 ![](/figure/gallery/Jujingyi/image1.png)
 ![](/figure/gallery/Jujingyi/image2.png)
