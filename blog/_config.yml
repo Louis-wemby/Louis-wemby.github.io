@@ -99,10 +99,10 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: butterfly
 
-# Music player
-aplayer:
-  meting: true
-  asset_inject: false
+# Music player (Disabled)
+# aplayer:
+  # meting: true
+  # asset_inject: false
 
 # Local search
 search:

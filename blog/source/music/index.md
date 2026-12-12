@@ -15,7 +15,10 @@ aside: false
      data-id="17651175143"
      data-server="netease"
      data-type="playlist"
-     data-autoplay="false">
+     data-fixed="true"
+     data-autoplay="false"
+     data-order="random"
+     data-volume="0.7">
 </div>
 
 **Welcome to music world. Relax and appreciate.**
