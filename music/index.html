@@ -1,13 +1,13 @@
-<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>Music 🎵 | Louis Base</title><meta name="author" content="Louis Xiong"><meta name="copyright" content="Louis Xiong"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="Welcome to music world. Relax and appreciate. If you have a taste for Beyond, you know true music. 🖤  🎶 About the playlistThe current playlist only contains songs of Beyond. All are free versi">
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>Music 🎵 | Louis Base</title><meta name="author" content="Louis Xiong"><meta name="copyright" content="Louis Xiong"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="Welcome to music world. Relax and appreciate. If you have a taste for Beyond, you know true music. 🖤  🎶 About the playlistThe current playlist only contains songs of Beyond. All are free vers">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Music 🎵">
 <meta property="og:url" content="http://louis-wemby.github.io/music/index.html">
 <meta property="og:site_name" content="Louis Base">
-<meta property="og:description" content="Welcome to music world. Relax and appreciate. If you have a taste for Beyond, you know true music. 🖤  🎶 About the playlistThe current playlist only contains songs of Beyond. All are free versi">
+<meta property="og:description" content="Welcome to music world. Relax and appreciate. If you have a taste for Beyond, you know true music. 🖤  🎶 About the playlistThe current playlist only contains songs of Beyond. All are free vers">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="http://louis-wemby.github.io/img/avatar.jpg">
 <meta property="article:published_time" content="2026-01-07T01:56:38.000Z">
-<meta property="article:modified_time" content="2026-12-12T16:11:51.602Z">
+<meta property="article:modified_time" content="2026-12-12T16:12:38.468Z">
 <meta property="article:author" content="Louis Xiong">
 <meta property="article:tag" content="Life &amp; Tech &amp; Photography">
 <meta name="twitter:card" content="summary">
@@ -144,7 +144,27 @@
   isHighlightShrink: false,
   isToc: false,
   pageType: 'page'
-}</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css"><meta name="generator" content="Hexo 8.1.1"></head><body><div class="bg-animation" id="web_bg"></div><script>(() => {
+}</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css"><style>
+    .aplayer {
+      color: #4c4948;
+    }
+    .container .aplayer {
+      margin: 0 0 20px;
+    }
+    .container .aplayer ol,
+    .container .aplayer ul {
+      margin: 0;
+      padding: 0;
+    }
+    .container .aplayer li {
+      margin: 0;
+      padding: 0 15px;
+    }
+    .container .aplayer li::before {
+      content: none;
+    }
+  </style>
+<meta name="generator" content="Hexo 8.1.1"></head><body><div class="bg-animation" id="web_bg"></div><script>(() => {
   const arr = ["background-color: #FF9F1C;","background-color: #8A80E6;","background-color: #EDEAF7;","background-color: #E4C1D9;","background-color: #3A5A60;"]
   const webBgDiv = document.getElementById('web_bg')
 
@@ -165,7 +185,15 @@
 <!-- {% meting "17651175143" "netease" "playlist" autoplay fixed mini %} -->
 
 <!-- new version -->
-<div class="aplayer" data-id="17651175143" data-server="netease" data-type="playlist" data-autoplay="true" muted></div>
+<div class="aplayer"
+     data-id="17651175143"
+     data-server="netease"
+     data-type="playlist"
+     data-fixed="true"
+     data-autoplay="false"
+     data-order="random"
+     data-volume="0.7">
+</div>
 
 <p><strong>Welcome to music world. Relax and appreciate.</strong></p>
 <p><strong>If you have a taste for Beyond, you know true music.</strong> 🖤</p>
@@ -299,7 +327,27 @@
 
   btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
   window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
-})()</script></div><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script><canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+})()</script></div><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script><script>
+    var __runMeting = function () {
+      if (window.aplayers) {
+        try {
+          window.aplayers.forEach(function (p) {
+            if (!p.options.fixed) p.destroy();
+          });
+        } catch (e) {}
+      }
+      if (
+        typeof loadMeting === 'function' &&
+        document.getElementsByClassName('aplayer').length
+      ) {
+        loadMeting();
+      }
+    };
+
+    window.addEventListener('load', __runMeting);
+    document.addEventListener('pjax:complete', __runMeting);
+  </script>
+<canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
 POWERMODE.shake = false;
 POWERMODE.mobile = false;
 document.body.addEventListener('input', POWERMODE);
