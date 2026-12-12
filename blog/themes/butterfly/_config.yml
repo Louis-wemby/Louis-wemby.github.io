@@ -1072,10 +1072,52 @@ css_prefix: true
 inject:
   head:
   - '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">'
+  - |
+    <style>
+        .aplayer {
+          color: #4c4948;
+        }
+        .container .aplayer {
+          margin: 0 0 20px;
+        }
+        .container .aplayer ol,
+        .container .aplayer ul {
+          margin: 0;
+          padding: 0;
+        }
+        .container .aplayer li {
+          margin: 0;
+          padding: 0 15px;
+        }
+        .container .aplayer li::before {
+          content: none;
+        }
+      </style>
   bottom:
   - '<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>'
   - '<script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>'
-    # - <script src="xxxx"></script>
+  - |
+    <script>
+        var __runMeting = function () {
+          if (window.aplayers) {
+            try {
+              window.aplayers.forEach(function (p) {
+                if (!p.options.fixed) p.destroy();
+              });
+            } catch (e) {}
+          }
+          if (
+            typeof loadMeting === 'function' &&
+            document.getElementsByClassName('aplayer').length
+          ) {
+            loadMeting();
+          }
+        };
+
+        window.addEventListener('load', __runMeting);
+        document.addEventListener('pjax:complete', __runMeting);
+      </script>
+  # - <script src="xxxx"></script>
 
 # CDN Settings
 # Don't modify the following settings unless you know how they work
