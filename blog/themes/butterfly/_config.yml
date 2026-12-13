@@ -1175,7 +1175,7 @@ CDN:
     # mathjax:
     # medium_zoom:
     # mermaid:
-    # meting_js:
+    meting_js: /js/Meting.min.js
     # prismjs_autoloader:
     # prismjs_js:
     # prismjs_lineNumber_js:
