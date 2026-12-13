@@ -307,28 +307,7 @@
 
   btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
   window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
-})()</script></div><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script>
-(function () {
-    'use strict';
-
-    function initMeting() {
-        document.querySelectorAll('meting-js').forEach(function (element) {
-            if (element.dataset.initialized) return;
-            element.dataset.initialized = 'true';
-        });
-    }
-
-    window.addEventListener('load', initMeting);
-    document.addEventListener('pjax:complete', initMeting);
-
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initMeting);
-    } else {
-        initMeting();
-    }
-})();
-</script>
-<canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+})()</script></div><script src="/js/global-meting-controls.js"></script><canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
 POWERMODE.shake = false;
 POWERMODE.mobile = false;
 document.body.addEventListener('input', POWERMODE);
@@ -349,7 +328,7 @@ document.body.addEventListener('input', POWERMODE);
 
   btf.addGlobalFn('pjaxSend', destroyAplayer, 'destroyAplayer')
   btf.addGlobalFn('pjaxComplete', loadMeting, 'runMetingJS')
-})()</script><script src="/true" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+})()</script><script src="https://cdn.jsdelivr.net/npm/pjax/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
   const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
 
   window.pjax = new Pjax({
