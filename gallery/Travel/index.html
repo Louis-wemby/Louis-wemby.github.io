@@ -307,25 +307,26 @@
   btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
   window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
 })()</script></div><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script>
-    var __runMeting = function () {
-      if (window.aplayers) {
-        try {
-          window.aplayers.forEach(function (p) {
-            if (!p.options.fixed) p.destroy();
-          });
-        } catch (e) {}
-      }
-      if (
-        typeof loadMeting === 'function' &&
-        document.getElementsByClassName('aplayer').length
-      ) {
-        loadMeting();
-      }
-    };
+(function () {
+    'use strict';
 
-    window.addEventListener('load', __runMeting);
-    document.addEventListener('pjax:complete', __runMeting);
-  </script>
+    function initMeting() {
+        document.querySelectorAll('meting-js').forEach(function (element) {
+            if (element.dataset.initialized) return;
+            element.dataset.initialized = 'true';
+        });
+    }
+
+    window.addEventListener('load', initMeting);
+    document.addEventListener('pjax:complete', initMeting);
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initMeting);
+    } else {
+        initMeting();
+    }
+})();
+</script>
 <canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
 POWERMODE.shake = false;
 POWERMODE.mobile = false;
