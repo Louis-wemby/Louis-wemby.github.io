@@ -10,8 +10,8 @@ aside: false
 <!-- old version -->
 <!-- {% meting "17651175143" "netease" "playlist" autoplay fixed mini %} -->
 
-<!-- new version -->
-<div class="aplayer"
+<!-- old version: loadMeting() -->
+<!-- <div class="aplayer"
      data-id="17651175143"
      data-server="netease"
      data-type="playlist"
@@ -19,7 +19,18 @@ aside: false
      data-autoplay="false"
      data-order="random"
      data-volume="0.7">
-</div>
+</div> -->
+
+<!-- new version -->
+<meting-js
+    id="17651175143"
+    server="netease"
+    type="playlist"
+    fixed="true"
+    autoplay="false"
+    order="random"
+    volume="0.7">
+</meting-js>
 
 **Welcome to music world. Relax and appreciate.**
 
