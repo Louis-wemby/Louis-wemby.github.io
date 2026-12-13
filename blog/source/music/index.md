@@ -22,7 +22,7 @@ aside: false
 </div> -->
 
 <!-- new version -->
-<meting-js
+<!-- <meting-js
     id="17651175143"
     server="netease"
     type="playlist"
@@ -30,7 +30,7 @@ aside: false
     autoplay="false"
     order="random"
     volume="0.7">
-</meting-js>
+</meting-js> -->
 
 **Welcome to music world. Relax and appreciate.**
 
