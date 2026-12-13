@@ -1094,28 +1094,45 @@ inject:
         }
       </style>
   bottom:
-  - '<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>'
+  # - '<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>'
   # - '<script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>'
   - |
     <script>
     (function () {
         'use strict';
 
+        function mountMetingPlayer() {
+            if (!/^\/music\/?$/.test(location.pathname)) return;
+
+            if (document.querySelector(
+                'meting-js[data-global-meting-player="true"]'
+            )) return;
+
+            const player = document.createElement('meting-js');
+
+            player.setAttribute('data-global-meting-player', 'true');
+            player.setAttribute('id', '17651175143');
+            player.setAttribute('server', 'netease');
+            player.setAttribute('type', 'playlist');
+            player.setAttribute('fixed', 'true');
+            player.setAttribute('autoplay', 'false');
+            player.setAttribute('order', 'random');
+            player.setAttribute('volume', '0.7');
+
+            document.body.appendChild(player);
+        }
+
         function initMeting() {
-            document.querySelectorAll('meting-js').forEach(function (element) {
-                if (element.dataset.initialized) return;
-                element.dataset.initialized = 'true';
-            });
+            if (!window.customElements) return;
+
+            customElements.whenDefined('meting-js')
+                .then(mountMetingPlayer);
         }
 
         window.addEventListener('load', initMeting);
         document.addEventListener('pjax:complete', initMeting);
 
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initMeting);
-        } else {
-            initMeting();
-        }
+        initMeting();
     })();
     </script>
   # - <script src="xxxx"></script>
@@ -1180,7 +1197,7 @@ CDN:
     # prismjs_autoloader:
     # prismjs_js:
     # prismjs_lineNumber_js:
-    pjax: true
+    pjax: https://cdn.jsdelivr.net/npm/pjax/pjax.min.js
     # sharejs:
     # sharejs_css:
     # snackbar:
