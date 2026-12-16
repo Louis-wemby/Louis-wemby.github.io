@@ -160,7 +160,7 @@ aside: false
   border-top: 1px solid var(--about-border);
 }
 
-.about-page .research-entry h3 {
+.about-page .research-entry .research-title {
   margin: 0 0 8px;
   font-size: 1.08rem;
   font-weight: 700;
@@ -186,7 +186,7 @@ aside: false
   font-size: 0.94rem;
 }
 
-.about-page .future-panel {
+/* .about-page .future-panel {
   display: flex;
   align-items: flex-start;
   gap: 18px;
@@ -195,7 +195,7 @@ aside: false
   border-left: 3px solid var(--about-accent);
   border-radius: 8px;
   line-height: 1.8;
-}
+} */
 
 .about-page .future-panel > i {
   flex: 0 0 auto;
@@ -265,7 +265,7 @@ aside: false
         <img src="https://github.com/Louis-wemby/Louis-wemby.github.io/blob/main/blog/source/figure/about/avatar.jpg?raw=true" alt="Louis's avatar" />
       </div>
 
-  <h2 class="profile-name">Louis</h2>
+  <p class="profile-name">✨Louis Xiong</p>
   <div class="profile-meta">
     <i class="fas fa-dna" aria-hidden="true"></i> Bioinformatics & Oncology<br>
     <i class="fas fa-university" aria-hidden="true"></i> The University of Hong Kong
@@ -284,6 +284,9 @@ aside: false
     <a class="social-icon" href="https://www.instagram.com/looouis21" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">
       <i class="fab fa-instagram fa-2x" style="color: #E1306C;"></i>
     </a>
+    <a class="social-icon" href="https://www.facebook.com/profile.php?id=61596930790495" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook">
+      <i class="fab fa-facebook fa-2x" style="color: #1877F2;"></i>
+    </a>
     <a class="social-icon" href="https://www.linkedin.com/in/louis-xiong" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
       <i class="fab fa-linkedin fa-2x" style="color: #0077B5;"></i>
     </a>
@@ -291,22 +294,17 @@ aside: false
 </section>
 
   <section class="card-widget about-card">
-  <h2 class="about-heading"><i class="fas fa-bullseye" aria-hidden="true"></i> Research Focus</h2>
+  <div class="about-heading"><i class="fas fa-bullseye" aria-hidden="true"></i> Research Interest</div>
   <ul class="about-list">
+    <li><b>Cancer Genomics</b></li>
+    <li><b>Cancer Evolution</b></li>
     <li><b>Single-cell & Spatial Omics</b></li>
-    <li><b>Comparative Genomics</b></li>
     <li><b>AI for Science (Biology)</b></li>
-    <li><b>Mathematical Modeling</b></li>
   </ul>
-  <div class="about-note">
-    {% note flat cyan %}
-    Please check my recent posts for details.
-    {% endnote %}
-  </div>
   </section>
 
   <section class="card-widget about-card">
-    <h2 class="about-heading"><i class="fas fa-code" aria-hidden="true"></i> Tech Stack</h2>
+    <div class="about-heading"><i class="fas fa-code" aria-hidden="true"></i> Tech Stack</div>
     <div class="skill-group">
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
@@ -323,19 +321,17 @@ aside: false
   <main class="about-column about-main">
 
   <section class="card-widget about-card">
-  <h2 class="about-heading">👋 Hello, I'm Louis.</h2>
-  {% note flat blue %}
-  I got my Bachelor degree of Engineering from **Huazhong University of Science and Technology (HUST)** (major in **Bioinformatics**). I will commence my postgraduate study at LKS Faculty of Medicine, The University of Hong Kong, as an MPhil student.
+  <div class="about-heading">👋 Hello, I'm Louis.</div>
+  <p>I got my Bachelor degree of Engineering from Huazhong University of Science and Technology (HUST) (major in Bioinformatics). I will commence my postgraduate study at LKS Faculty of Medicine, The University of Hong Kong, as an MPhil student.
 
-  My passion lies in decoding the "Language of Life" through **computational approaches** and **single-cell analysis**. This blog serves as my digital garden where I cultivate knowledge, document workflows, and share slices of my life.
-  {% endnote %}
+  My passion lies in decoding the "Language of Life" through computational approaches and multi-omics analysis. This blog serves as my digital garden where I cultivate knowledge, document workflows, and share slices of my life.</p>
   </section>
 
   <section class="card-widget about-card">
-    <h2 class="about-heading"><i class="fas fa-flask" aria-hidden="true"></i> Research Experience</h2>
+    <div class="about-heading"><i class="fas fa-flask" aria-hidden="true"></i> Research Experience</div>
 
   <article class="research-entry">
-    <h3>🐦 Heterogeneity Between Bird Retinas (Ongoing)</h3>
+    <div class="research-title">🐦 Heterogeneity Between Bird Retinas</div>
     <p class="role-line"><b>Role:</b> Intern @ BGI & Graduation Thesis</p>
     <p>Investigating cellular heterogeneity in avian visual systems using spatial transcriptomics.</p>
     <ul>
@@ -346,43 +342,43 @@ aside: false
   </article>
 
   <article class="research-entry">
-    <h3>🧬 Genomic Evolution Analysis</h3>
+    <div class="research-title">🧬 Genomic Evolution Analysis</div>
     <p class="role-line"><b>Role:</b> Intern @ BGI</p>
     <p>Participated in a large-scale primate genome evolution project.</p>
     <ul>
-      <li>Performed <b>variant filtering</b> and phylogenetic tree reconstruction.</li>
-      <li>Handled TB-level genomic data on <b>Linux HPC clusters</b>.</li>
+      <li>Performed variant filtering and phylogenetic tree reconstruction.</li>
+      <li>Handled TB-level genomic data on Linux HPC clusters.</li>
     </ul>
   </article>
 
   <article class="research-entry">
-    <h3>🧫 Lactic Acid Bacteria Genomics</h3>
+    <div class="research-title">🧫 Lactic Acid Bacteria Genomics</div>
     <p>Explored the genomic features of multiple bacterial strains.</p>
     <ul>
-      <li>Constructed <b>gene copy-number matrices</b>.</li>
-      <li>Applied <b>Random Forest</b> models to identify phylogenetically informative marker genes.</li>
+      <li>Constructed gene copy-number matrices.</li>
+      <li>Applied Random Forest models to identify phylogenetically informative marker genes.</li>
       <li>Analyzed correlation between genomic features and ANI-based distances.</li>
     </ul>
   </article>
 </section>
 
   <section class="card-widget about-card">
-    <h2 class="about-heading"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Looking Forward</h2>
-    <div class="future-panel">
+    <div class="about-heading"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Looking Forward</div>
+    <!-- <div class="future-panel"> -->
       <!-- <i class="fas fa-rocket fa-3x" aria-hidden="true"></i> -->
       <div>
-        I will be conducting postgraduate research at HKU Med, working on cancer biology.
+        I will be conducting postgraduate research at HKUMed, working on cancer biology.
         <br>
         My goal is to leverage cutting-edge algorithms to solve complex biological puzzles.
       </div>
-    </div>
+    <!-- </div> -->
   </section>
   </main>
 
   </div>
 
   <footer class="about-quote">
-    <p>"Life is like a camera, focus on what is important."</p>
+    <p>"Pain is inevitable. Suffering is optional."</p>
     <small>If you find this blog useful, that is my greatest meaningful reward.</small>
   </footer>
 </div>
