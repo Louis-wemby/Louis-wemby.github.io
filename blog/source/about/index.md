@@ -33,7 +33,7 @@ aside: false
         <a class="social-icon" href="mailto:xiongyihan@connect.hku.hk" title="Email">
             <i class="fas fa-envelope fa-2x" style="color: #d44638; margin: 0 10px;"></i>
         </a>
-        <a class="social-icon" href="https://x.com/Louis_SPURSfan" target="_blank" title="X (Twitter)">
+        <a class="social-icon" href="https://x.com/yihanlouisxiong" target="_blank" title="X (Twitter)">
             <i class="fab fa-x-twitter fa-2x" style="color: #000; margin: 0 10px;"></i>
         </a>
         <a class="social-icon" href="https://www.instagram.com/looouis21" target="_blank" title="Instagram">
